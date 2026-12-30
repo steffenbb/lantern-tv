@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # lantern-tv-api. Build context: the api/ folder.
-FROM eclipse-temurin:21-jdk AS build
+FROM --platform=$BUILDPLATFORM eclipse-temurin:21-jdk AS build
 WORKDIR /src
 COPY gradlew settings.gradle.kts build.gradle.kts ./
 COPY gradle gradle
