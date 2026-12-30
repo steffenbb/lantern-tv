@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lantern phone screens only. Shared strings are hyg_* in :lantern. Keys start with hyg_ph_. -->
+<resources>
+    <string name="hyg_ph_app_name">Lantern</string>
+    <string name="hyg_ph_cast">Cast</string>
+    <string name="hyg_ph_profile">Profil</string>
+    <string name="hyg_ph_back">Tilbage</string>
+    <string name="hyg_ph_more_options">Flere muligheder</string>
+    <string name="hyg_ph_see_all_row">Se alle: %1$s</string>
+    <string name="hyg_ph_hero_page">Fremhævet %1$d af %2$d</string>
+    <string name="hyg_ph_top10_rank">Nummer %1$d</string>
+    <string name="hyg_ph_left">%1$s tilbage</string>
+    <string name="hyg_ph_in_days">om %1$d dage</string>
+    <string name="hyg_ph_tomorrow">i morgen</string>
+    <string name="hyg_ph_today">i dag</string>
+    <string name="hyg_ph_out_now">Ude nu</string>
+    <string name="hyg_ph_watch_trailer">Se trailer: %1$s</string>
+    <string name="hyg_ph_friend_rating">%1$s gav den %2$d</string>
+    <string name="hyg_ph_friends_line_one">%1$s gav den %2$s</string>
+    <string name="hyg_ph_friends_status">%1$s · %2$s</string>
+    <string name="hyg_ph_calm_mode">Rolig tilstand</string>
+    <string name="hyg_ph_calm_mode_hint">Ingen glidende forsider, ingen overtoninger</string>
+    <string name="hyg_ph_sort_by">Sortér efter</string>
+    <string name="hyg_ph_filters">Filtre</string>
+    <string name="hyg_ph_filters_count">Filtre · %1$d</string>
+    <string name="hyg_ph_any">Alle</string>
+    <string name="hyg_ph_yes">Ja</string>
+    <string name="hyg_ph_no">Nej</string>
+    <string name="hyg_ph_rating_at_least">%1$s+</string>
+    <string name="hyg_ph_age_up_to">Op til %1$s år</string>
+    <string name="hyg_ph_remove_filter">Fjern filteret %1$s</string>
+    <string name="hyg_ph_show_count">Vis resultater</string>
+    <string name="hyg_ph_rate_title">Bedøm %1$s</string>
+    <string name="hyg_ph_thumbs_up">Den var god</string>
+    <string name="hyg_ph_thumbs_down">Ikke for mig</string>
+    <string name="hyg_ph_clear_rating">Fjern bedømmelse</string>
+    <string name="hyg_ph_your_rating">Din bedømmelse: %1$s</string>
+    <string name="hyg_ph_fewer_from_row">Du ser færre som denne</string>
+    <string name="hyg_ph_marked_seen">Markeret som set</string>
+    <string name="hyg_ph_not_now_done">Skjult i 30 dage</string>
+    <string name="hyg_ph_added_to_list">Tilføjet til Min liste</string>
+    <string name="hyg_ph_removed_from_list">Fjernet fra Min liste</string>
+    <string name="hyg_ph_rated">Bedømt %1$s</string>
+    <string name="hyg_ph_more_choices">Flere valg</string>
+    <string name="hyg_ph_more_choices_hint">Versioner, lyd, undertekster, download, Watch Party</string>
+    <string name="hyg_ph_not_on_server">Ikke på din server endnu</string>
+    <string name="hyg_ph_hidden_title">Du har sagt, at den ikke er for dig</string>
+    <string name="hyg_ph_episode_number">%1$d. %2$s</string>
+    <string name="hyg_ph_episode_fallback">Afsnit %1$d</string>
+    <string name="hyg_ph_episodes_count">%1$d afsnit</string>
+    <string name="hyg_ph_directed_by">Instrueret af %1$s</string>
+    <string name="hyg_ph_less">Mindre</string>
+    <string name="hyg_ph_clear_search">Ryd søgning</string>
+    <string name="hyg_ph_mood_suggestions">Prøv en stemning</string>
+    <string name="hyg_ph_titles_mode">Titler</string>
+    <string name="hyg_ph_mood_working">Finder noget, der passer…</string>
+    <string name="hyg_ph_type_all">Alt</string>
+    <string name="hyg_ph_watched_badge">Set</string>
+    <string name="hyg_ph_why_match">%1$d %% match for dig</string>
+    <string name="hyg_ph_why_rating">%1$s fra %2$d stemmer</string>
+    <string name="hyg_ph_why_rating_short">Vurderet %1$s</string>
+    <string name="hyg_ph_offline_home">Viser din Silo-forside</string>
+    <string-array name="hyg_ph_mood_presets">
+        <item>Noget varmt og sjovt</item>
+        <item>Nordisk krimi i aften</item>
+        <item>Kort og godt</item>
+        <item>Til hele familien</item>
+        <item>Nervepirrende</item>
+        <item>En god tudefilm</item>
+        <item>Under 30 min</item>
+        <item>Binge-klar</item>
+        <item>Tankevækkende</item>
+        <item>Baggrundshygge</item>
+    </string-array>
+</resources>

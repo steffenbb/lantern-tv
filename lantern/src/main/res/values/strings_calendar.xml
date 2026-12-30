@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The calendar as a schedule: "Denne uge" on Nyt og kommende and the full calendar screens. -->
+<resources>
+    <string name="hyg_cal_this_week">This week</string>
+    <string name="hyg_cal_full">Full calendar</string>
+    <string name="hyg_cal_nothing_this_week">Nothing airs this week. More is on its way later.</string>
+    <string name="hyg_cal_more">+%1$d more this week</string>
+    <string name="hyg_cal_watch_now">Watch now</string>
+    <string name="hyg_cal_new_series">New series</string>
+    <string name="hyg_cal_new_season">New season</string>
+    <string name="hyg_cal_finale">Season finale</string>
+    <string name="hyg_cal_mid_season_finale">Mid-season finale</string>
+    <string name="hyg_cal_film">Film</string>
+    <string name="hyg_cal_whole_day">All day</string>
+    <string name="hyg_cal_all_day">Time not known</string>
+    <string name="hyg_cal_empty">Nothing from what you follow airs in the next 30 days. Follow a series or film to see it here.</string>
+    <string name="hyg_cal_back">Back</string>
+    <string name="hyg_cal_play">Play %1$s</string>
+</resources>

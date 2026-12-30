@@ -1,0 +1,102 @@
+package org.siloserver.silo.common.data.repository
+
+import androidx.room.Room
+import androidx.test.core.app.ApplicationProvider
+import org.siloserver.silo.common.data.db.SiloDatabase
+import org.siloserver.silo.model.personal.UserLibrary
+import org.siloserver.silo.network.AuthScopeSnapshot
+import org.siloserver.silo.network.DefaultIdentityTransitionBarrier
+import org.siloserver.silo.network.IdentityTransitionKind
+import org.siloserver.silo.repository.port.CatalogCacheWriteLease
+import kotlinx.coroutines.CompletableDeferred
+import kotlinx.coroutines.async
+import kotlinx.coroutines.test.runTest
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import kotlin.test.AfterTest
+import kotlin.test.Test
+import kotlin.test.assertEquals
+import kotlin.test.assertNull
+
+@RunWith(RobolectricTestRunner::class)
+class RoomCatalogCacheRepositoryTest {
+
+    private val db = Room.inMemoryDatabaseBuilder(
+        ApplicationProvider.getApplicationContext(),
+        SiloDatabase::class.java,
+    ).allowMainThreadQueries().build()
+
+    private var scope: AuthScopeSnapshot? = AuthScopeSnapshot("s1", "p1", "https://s1.example", null)
+    private val repo = RoomCatalogCacheRepository(db = db, snapshotProvider = { scope }, now = { 1000L })
+
+    @AfterTest
+    fun tearDown() = db.close()
+
+    @Test
+    fun scopedV2SectionsExcludeReplacementAuthority() = runTest {
+        val owner = scope!!
+        val sections = listOf(org.siloserver.silo.model.section.ResolvedSection("row", "custom", "Row"))
+        repo.cacheLibrarySectionsV2(7, sections, owner)
+        assertEquals(sections, repo.getCachedLibrarySectionsV2(7, owner))
+        assertNull(repo.getCachedLibrarySectionsV2(8, owner))
+        scope = owner.copy(profileToken = "new")
+        assertNull(repo.getCachedLibrarySectionsV2(7, scope!!))
+        assertNull(repo.getCachedLibrarySectionsV2(7, owner))
+        repo.cacheLibrarySectionsV2(7, sections, owner)
+        assertNull(repo.getCachedLibrarySectionsV2(7, scope!!))
+        scope = owner.copy(credentialEpoch = 2)
+        assertNull(repo.getCachedLibrarySectionsV2(7, scope!!))
+    }
+
+    @Test
+    fun writeStartedBeforeProfileSwitchIsNotAttributedToNewProfile() = runTest {
+        val snapshotRequested = CompletableDeferred<Unit>()
+        val releaseSnapshot = CompletableDeferred<Unit>()
+        val identityTransitions = DefaultIdentityTransitionBarrier()
+        val delayedRepo = RoomCatalogCacheRepository(
+            db = db,
+            snapshotProvider = {
+                snapshotRequested.complete(Unit)
+                releaseSnapshot.await()
+                scope
+            },
+            identityTransitions = identityTransitions,
+            now = { 1000L },
+        )
+
+        val oldProfileWrite = async {
+            delayedRepo.cacheLibraries(listOf(UserLibrary(id = 1, name = "Profile A", type = "movie")))
+        }
+        snapshotRequested.await()
+        identityTransitions.changing(IdentityTransitionKind.PROFILE_SWITCH) {
+            scope = AuthScopeSnapshot("s1", "p2", "https://s1.example", null)
+        }
+        releaseSnapshot.complete(Unit)
+        oldProfileWrite.await()
+
+        assertNull(delayedRepo.getCachedLibraries())
+    }
+
+    @Test
+    fun writeRequestedByOldProfileButInvokedAfterSwitchIsNotAttributedToNewProfile() = runTest {
+        val identityTransitions = DefaultIdentityTransitionBarrier()
+        val oldProfileGeneration = identityTransitions.generation.value
+        val guardedRepo = RoomCatalogCacheRepository(
+            db = db,
+            snapshotProvider = { scope },
+            identityTransitions = identityTransitions,
+            now = { 1000L },
+        )
+        identityTransitions.changing(IdentityTransitionKind.PROFILE_SWITCH) {
+            scope = AuthScopeSnapshot("s1", "p2", "https://s1.example", null)
+        }
+
+        guardedRepo.cacheLibraries(
+            listOf(UserLibrary(id = 1, name = "Profile A", type = "movie")),
+            CatalogCacheWriteLease(oldProfileGeneration),
+        )
+
+        assertEquals(0L, oldProfileGeneration)
+        assertNull(guardedRepo.getCachedLibraries())
+    }
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kalenderen som en plan: "Denne uge" på Nyt og kommende og de fulde kalenderskærme. -->
+<resources>
+    <string name="hyg_cal_this_week">Denne uge</string>
+    <string name="hyg_cal_full">Hele kalenderen</string>
+    <string name="hyg_cal_nothing_this_week">Intet sendes i denne uge. Der kommer mere senere.</string>
+    <string name="hyg_cal_more">+%1$d mere i denne uge</string>
+    <string name="hyg_cal_watch_now">Se nu</string>
+    <string name="hyg_cal_new_series">Ny serie</string>
+    <string name="hyg_cal_new_season">Ny sæson</string>
+    <string name="hyg_cal_finale">Sæsonfinale</string>
+    <string name="hyg_cal_mid_season_finale">Midtsæsonfinale</string>
+    <string name="hyg_cal_film">Film</string>
+    <string name="hyg_cal_whole_day">Hele dagen</string>
+    <string name="hyg_cal_all_day">Tidspunkt ukendt</string>
+    <string name="hyg_cal_empty">Intet af det, du følger, sendes de næste 30 dage. Følg en serie eller film for at se den her.</string>
+    <string name="hyg_cal_back">Tilbage</string>
+    <string name="hyg_cal_play">Afspil %1$s</string>
+</resources>

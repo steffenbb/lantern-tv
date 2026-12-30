@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Titlers vurderinger: Rotten Tomatoes, IMDb, TMDB, Trakt (docs/lantern/ratings.md). -->
+<resources>
+    <string name="hyg_sort_rt">Rotten Tomatoes</string>
+    <string name="hyg_sort_imdb">IMDb</string>
+    <string name="hyg_rating_rt_fresh">Rotten Tomatoes, anmeldere: %1$s, frisk</string>
+    <string name="hyg_rating_rt_rotten">Rotten Tomatoes, anmeldere: %1$s, rådden</string>
+    <string name="hyg_rating_audience">Rotten Tomatoes, publikum: %1$s</string>
+    <string name="hyg_rating_imdb">IMDb: %1$s</string>
+    <string name="hyg_rating_tmdb">TMDB: %1$s</string>
+    <string name="hyg_rating_trakt">Trakt: %1$s</string>
+    <string name="hyg_sort_list_added">Senest på listen</string>
+</resources>

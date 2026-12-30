@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The in-app updater (docs/lantern/releases.md). Keys start with hyg_up_; Danish in values-da. -->
+<resources>
+    <string name="hyg_up_available_title">New version (%1$s) ready</string>
+    <string name="hyg_up_installed">You have version %1$s</string>
+    <string name="hyg_up_whats_new">What\'s new</string>
+    <string name="hyg_up_size">%1$s MB</string>
+    <string name="hyg_up_update">Update</string>
+    <string name="hyg_up_later">Later</string>
+    <string name="hyg_up_close">Close</string>
+    <string name="hyg_up_retry">Try again</string>
+    <string name="hyg_up_downloading">Downloading … %1$d %%</string>
+    <string name="hyg_up_downloading_unknown">Downloading …</string>
+    <string name="hyg_up_installing">Android will ask you to confirm the update.</string>
+    <string name="hyg_up_permission_title">Let Lantern install updates</string>
+    <string name="hyg_up_permission_body">Android must allow Lantern to install apps. Turn on \"Allow from this source\" for Lantern in Settings, then come back here and the update carries on.</string>
+    <string name="hyg_up_open_settings">Open Settings</string>
+    <string name="hyg_up_check">Check for update</string>
+    <string name="hyg_up_checking">Looking for an update …</string>
+    <string name="hyg_up_up_to_date">You have the newest version</string>
+    <string name="hyg_up_failed_title">The update didn\'t work</string>
+    <string name="hyg_up_failed_network">The update could not be downloaded. Check the connection and try again.</string>
+    <string name="hyg_up_failed_checksum">The downloaded file was not complete. Try again.</string>
+    <string name="hyg_up_failed_install">Android did not install the update.</string>
+</resources>

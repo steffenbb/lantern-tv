@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hyg_suggest_title">Suggestions</string>
+    <string name="hyg_suggest_movie">Film</string>
+    <string name="hyg_suggest_series">Series</string>
+    <string name="hyg_suggest_person">Person</string>
+    <string name="hyg_search_not_in_silo">Not in Silo yet</string>
+    <string name="hyg_search_try_mood">Try a mood</string>
+    <string name="hyg_trailer_added">Added to list</string>
+    <string name="hyg_key_hold_ok">Hold OK</string>
+    <string name="hyg_more_options">More options</string>
+</resources>

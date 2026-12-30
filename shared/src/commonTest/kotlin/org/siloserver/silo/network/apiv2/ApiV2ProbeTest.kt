@@ -1,0 +1,98 @@
+package org.siloserver.silo.network.apiv2
+
+import io.ktor.client.HttpClient
+import io.ktor.client.engine.mock.MockEngine
+import io.ktor.client.engine.mock.respond
+import io.ktor.client.plugins.contentnegotiation.ContentNegotiation
+import io.ktor.http.HttpHeaders
+import io.ktor.http.HttpStatusCode
+import io.ktor.http.headersOf
+import io.ktor.serialization.kotlinx.json.json
+import kotlin.test.Test
+import kotlin.test.assertEquals
+import kotlin.test.assertIs
+import kotlinx.coroutines.test.runTest
+import org.siloserver.silo.network.SiloJson
+
+/**
+ * The compatibility rule, case by case. Only a 404 whose body is exactly what
+ * the v1 alpha listener's `http.NotFound` emits for an unknown `/api/v2` path
+ * (`404 page not found`, at most one trailing newline) is the update-server
+ * state; everything else stays its own failure kind.
+ */
+class ApiV2ProbeTest {
+
+    private fun client(
+        handler: suspend io.ktor.client.engine.mock.MockRequestHandleScope.(io.ktor.client.request.HttpRequestData) -> io.ktor.client.request.HttpResponseData,
+    ) = HttpClient(MockEngine { request -> handler(request) }) {
+        install(ContentNegotiation) { json(SiloJson) }
+    }
+
+    private suspend fun probe(
+        status: HttpStatusCode,
+        body: String,
+        contentType: String,
+        brandingStatus: HttpStatusCode = HttpStatusCode.NotFound,
+        brandingBody: String = "404 page not found\n",
+        brandingContentType: String = "text/plain; charset=utf-8",
+    ): ApiV2ProbeResult {
+        val recorded = mutableListOf<String>()
+        val client = client { request ->
+            recorded += request.url.toString()
+            if (request.url.toString().endsWith(ApiV2Probe.BRANDING_CONFIGURATION_PATH)) {
+                respond(brandingBody, brandingStatus, headersOf(HttpHeaders.ContentType, brandingContentType))
+            } else {
+                respond(body, status, headersOf(HttpHeaders.ContentType, contentType))
+            }
+        }
+        val result = ApiV2Probe(client).probe("https://silo.example/")
+        val expected = if (status == HttpStatusCode.NotFound && !ApiV2Probe.isJellyfinCompatProblem(body)) {
+            listOf(
+                "https://silo.example/api/v2/system/info",
+                "https://silo.example/Branding/Configuration",
+            )
+        } else {
+            listOf("https://silo.example/api/v2/system/info")
+        }
+        assertEquals(expected, recorded)
+        return result
+    }
+
+    @Test
+    fun jellyfinCompatProblem404IsDetectedInOneRequest() = runTest {
+        val problem = """{"type":"https://siloserver.org/docs/api/v2/problems/jellyfin_compat_endpoint","title":"Jellyfin compatibility address","status":404,"detail":"This address is for Jellyfin-compatible apps. Use your main Silo server address instead."}"""
+        val result = probe(HttpStatusCode.NotFound, problem, "application/problem+json")
+        assertEquals(ApiV2ProbeResult.JellyfinCompatEndpoint, result)
+    }
+
+    @Test
+    fun legacy404WithSiloJellyfinBrandingIsJellyfinCompatEndpoint() = runTest {
+        val branding = """{"LoginDisclaimer":"Silo provides Jellyfin-compatible app support. Silo is not affiliated with or endorsed by the Jellyfin project.","SplashscreenEnabled":false}"""
+        val result = probe(
+            status = HttpStatusCode.NotFound,
+            body = "404 page not found\n",
+            contentType = "text/plain; charset=utf-8",
+            brandingStatus = HttpStatusCode.OK,
+            brandingBody = branding,
+            brandingContentType = "application/json",
+        )
+        assertEquals(ApiV2ProbeResult.JellyfinCompatEndpoint, result)
+    }
+
+    @Test
+    fun legacy404WithBranding401Or403IsAuthenticationNotUpdateServer() = runTest {
+        for (brandingStatus in listOf(HttpStatusCode.Unauthorized, HttpStatusCode.Forbidden)) {
+            val result = probe(
+                status = HttpStatusCode.NotFound,
+                body = "404 page not found\n",
+                contentType = "text/plain; charset=utf-8",
+                brandingStatus = brandingStatus,
+                brandingBody = "Auth required",
+                brandingContentType = "text/plain",
+            )
+            val failure = assertIs<ApiV2ProbeResult.Failure>(result)
+            assertEquals(ApiV2ProbeResult.Kind.AUTHENTICATION, failure.kind)
+            assertEquals(brandingStatus.value, failure.status)
+        }
+    }
+}

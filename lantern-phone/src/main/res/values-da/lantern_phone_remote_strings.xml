@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hyg_rm_on_tv">På %1$s</string>
+    <string name="hyg_rm_tv_ready">Lantern er klar</string>
+    <string name="hyg_rm_tv_ready_hint">Styr tv\'et herfra</string>
+    <string name="hyg_rm_pad_hint">Tryk eller stryg for at flytte · hold OK for mere</string>
+    <string name="hyg_rm_type_hint">Søg på tv\'et…</string>
+    <string name="hyg_rm_close_keyboard">Luk søgning</string>
+    <string name="hyg_rm_up">Op</string>
+    <string name="hyg_rm_down">Ned</string>
+    <string name="hyg_rm_left">Venstre</string>
+    <string name="hyg_rm_right">Højre</string>
+    <string name="hyg_rm_ok">OK</string>
+    <string name="hyg_rm_more">Flere valg</string>
+    <string name="hyg_rm_back">Tilbage</string>
+    <string name="hyg_rm_home">Hjem</string>
+    <string name="hyg_rm_search">Søg</string>
+    <string name="hyg_rm_play">Afspil</string>
+    <string name="hyg_rm_pause">Pause</string>
+    <string name="hyg_rm_mode_playing">Afspilning</string>
+    <string name="hyg_rm_mode_remote">Fjernbetjening</string>
+    <string name="hyg_rm_show_on_tv">Vis på tv</string>
+    <string name="hyg_rm_shown_on_tv">Åbnet på %1$s</string>
+</resources>

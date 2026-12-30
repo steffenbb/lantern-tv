@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Browsing and discovery (wave contract): search, brands, lists, calendar, surprise, badges. -->
+<resources>
+    <string name="hyg_w_top_result">Bedste match</string>
+    <string name="hyg_w_recent">Seneste søgninger</string>
+    <string name="hyg_w_clear_recent">Ryd</string>
+    <string name="hyg_w_remove_recent">Fjern %1$s</string>
+    <string name="hyg_w_voice">Søg med stemmen</string>
+    <string name="hyg_w_brands">Netværk og studier</string>
+    <plurals name="hyg_w_titles_count">
+        <item quantity="one">%d titel</item>
+        <item quantity="other">%d titler</item>
+    </plurals>
+    <string name="hyg_w_network">Tv-netværk</string>
+    <string name="hyg_w_studio">Studie</string>
+    <string name="hyg_w_my_lists">Mine lister</string>
+    <string name="hyg_w_smart_lists">Smarte lister</string>
+    <string name="hyg_w_smart">Smart</string>
+    <string name="hyg_w_lists_empty">Ingen lister endnu. Lister, du laver på Lanterns hjemmeside, kommer her.</string>
+    <string name="hyg_w_list_empty">Listen er tom.</string>
+    <string name="hyg_w_calendar">Kalender</string>
+    <string name="hyg_w_calendar_empty">Intet på vej de næste 30 dage.</string>
+    <string name="hyg_w_surprise">Overrask mig</string>
+    <string name="hyg_w_surprise_another">En anden</string>
+    <string name="hyg_w_surprise_title">Aftenens bud</string>
+    <string name="hyg_w_finish_yes">Ja</string>
+    <string name="hyg_w_finish_pause">Sæt på pause</string>
+    <string name="hyg_w_finish_stop">Stop</string>
+    <string name="hyg_w_finish_not_now">Ikke nu</string>
+    <string name="hyg_w_finish_question">Blev du færdig med %1$s?</string>
+    <string name="hyg_taste_question">Hvad synes du om %1$s?</string>
+    <string name="hyg_taste_love">Elskede den</string>
+    <string name="hyg_taste_like">Kunne godt lide den</string>
+    <string name="hyg_taste_meh">Okay</string>
+    <string name="hyg_taste_dislike">Ikke noget for mig</string>
+    <string name="hyg_taste_unseen">Har ikke set den</string>
+    <string name="hyg_taste_banner_title">Lær din smag at kende</string>
+    <string name="hyg_taste_banner_sub">Bedøm et par titler på 20 sekunder, så rammer forslagene plet.</string>
+    <string name="hyg_taste_start">Start smagstest</string>
+    <string name="hyg_pick3">Vælg mellem 3</string>
+    <string name="hyg_pick3_title">Hvad vil du helst se?</string>
+    <string name="hyg_pick3_safe">Sikkert valg</string>
+    <string name="hyg_pick3_fresh">Nyt fra din smag</string>
+    <string name="hyg_pick3_wild">Wildcard</string>
+    <string name="hyg_pick3_again">3 nye bud</string>
+    <string name="hyg_pivot_row">Lignende det du lige kiggede på</string>
+    <string name="hyg_pivot_seed">Fordi du kiggede på %1$s</string>
+    <string name="hyg_trailers_feed">Trailer-feed</string>
+    <string name="hyg_trailers_watch">Se nu</string>
+    <string name="hyg_trailers_add_list">Tilføj til liste</string>
+    <string name="hyg_trailers_not_for_me">Ikke for mig</string>
+    <string name="hyg_w_answer_failed">Det blev ikke gemt. Prøv igen.</string>
+    <string name="hyg_w_nothing_here">Her er intet endnu</string>
+    <string name="hyg_w_badge_watched">Set</string>
+    <string name="hyg_w_badge_new_episode">Nyt afsnit</string>
+    <string name="hyg_w_badge_new_season">Ny sæson</string>
+    <string name="hyg_w_badge_danish_audio">Dansk tale</string>
+    <string name="hyg_w_badge_last_chance">Sidste chance</string>
+    <string name="hyg_w_badge_next">Næste</string>
+    <string name="hyg_w_badge_current">Nu</string>
+    <string name="hyg_w_badge_request">Kan ønskes</string>
+    <string name="hyg_person_awards">Priser og anerkendelse</string>
+    <string name="hyg_person_award_for">for %1$s</string>
+    <string name="hyg_person_franchises">Filmserier</string>
+    <plurals name="hyg_person_franchise_count">
+        <item quantity="one">%d film i serien</item>
+        <item quantity="other">%d film i serien</item>
+    </plurals>
+</resources>

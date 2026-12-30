@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hyg_x_seasonal">Seasonal touches</string>
+    <string name="hyg_x_seasonal_hint">A little snow at Christmas, sparks at New Year. Never in Calm mode.</string>
+
+    <string name="hyg_x_screensaver">Lantern</string>
+    <string name="hyg_x_screensaver_unseen">Not seen yet</string>
+    <string name="hyg_x_match">%1$d %% match</string>
+    <string name="hyg_x_screensaver_open">OK opens the title</string>
+    <string name="hyg_x_screensaver_family">Family-friendly screensaver</string>
+    <string name="hyg_x_idle">Screensaver in the app</string>
+    <string name="hyg_x_idle_off">Off</string>
+    <string name="hyg_x_idle_minutes">After %1$d min</string>
+    <string name="hyg_x_screensaver_empty">Nothing to show right now.</string>
+
+    <string name="hyg_x_recap_title">Previously on…</string>
+    <string name="hyg_x_recap_upto">Season %1$d up to episode %2$d · no spoilers</string>
+    <string name="hyg_x_recap_away">It\'s been %1$d days since you last watched.</string>
+    <string name="hyg_x_recap_loading">Writing a spoiler-free recap…</string>
+    <string name="hyg_x_recap_none">There is no recap of this yet.</string>
+    <string name="hyg_x_recap_failed">The recap could not be loaded.</string>
+    <string name="hyg_x_recap_play">Play</string>
+    <string name="hyg_x_recap_skip">Skip</string>
+    <string name="hyg_x_retry">Try again</string>
+    <string name="hyg_x_close">Close</string>
+
+    <string name="hyg_x_cast_title">Cast</string>
+    <string name="hyg_x_cast_where">Where do I know them from?</string>
+    <string name="hyg_x_cast_seen_in">Seen in %1$s</string>
+    <string name="hyg_x_cast_and">and</string>
+    <string name="hyg_x_cast_guest">Guest star</string>
+    <string name="hyg_x_cast_empty">No cast known.</string>
+    <string name="hyg_x_cast_failed">The cast could not be loaded.</string>
+    <string name="hyg_x_cast_after_playback">Their page opens when you stop playback.</string>
+
+    <string name="hyg_x_wrapped">Your %1$d</string>
+    <string name="hyg_x_month">Your %1$s</string>
+    <string name="hyg_x_wrapped_card_title">Your %1$d on Lantern is ready</string>
+    <string name="hyg_x_month_card_title">Your %1$s on Lantern</string>
+    <string name="hyg_x_wrapped_card_text">Hours, favourites and who you watched most.</string>
+    <string name="hyg_x_open_recap">See it</string>
+    <string name="hyg_x_later">Later</string>
+    <string name="hyg_x_wrapped_empty">Not enough watched yet for a look back.</string>
+    <string name="hyg_x_wrapped_failed">The look back could not be loaded.</string>
+    <string name="hyg_x_slide_of">%1$d of %2$d</string>
+    <string name="hyg_x_next">Next</string>
+    <string name="hyg_x_previous">Previous</string>
+    <string name="hyg_x_unit_hours">hours</string>
+    <string name="hyg_x_unit_days">days in a row</string>
+    <string name="hyg_x_unit_episodes">episodes in one day</string>
+    <string name="hyg_x_unit_percent">agreed</string>
+    <string name="hyg_x_unit_viewings">times</string>
+    <string name="hyg_x_unit_titles">titles</string>
+    <string name="hyg_x_unit_milestone">in all</string>
+    <string name="hyg_x_wrapped_hint">◀ ▶ to move · OK opens</string>
+    <string name="hyg_x_skip_preview">Skip Preview</string>
+</resources>

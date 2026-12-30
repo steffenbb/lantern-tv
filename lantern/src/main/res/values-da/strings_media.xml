@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Titelmelodier på titelsider og trailer-previews (docs/lantern/trailers-and-themes.md). -->
+    <string name="hyg_media_theme_songs">Titelmelodier</string>
+    <string name="hyg_media_theme_songs_hint">En series titelmelodi spiller stille på dens side</string>
+    <string name="hyg_media_youtube_trailers">Trailere fra YouTube</string>
+    <string name="hyg_media_youtube_trailers_hint">Previews i YouTubes afspiller, aldrig på mobildata</string>
+    <string name="hyg_media_trailer_sound">Lyd på trailere</string>
+    <string name="hyg_media_trailer_sound_hint">Lyden toner langsomt ind, når traileren spiller</string>
+    <string name="hyg_sub_primary">Primære undertekster</string>
+    <string name="hyg_sub_primary_hint">Bruges ved ny afspilning (tilsidesætter Indstillinger)</string>
+    <string name="hyg_sub_secondary">Sekundære undertekster</string>
+    <string name="hyg_sub_secondary_hint">Vises over de primære, når sporet findes</string>
+    <string name="hyg_sub_standard">Standard</string>
+    <string name="hyg_sub_standard_primary_da">Standard (Dansk)</string>
+    <string name="hyg_sub_standard_primary_hi">Standard (Hindi)</string>
+    <string name="hyg_sub_standard_secondary_en">Standard (Engelsk)</string>
+    <string name="hyg_sub_lang_da">Dansk</string>
+    <string name="hyg_sub_lang_en">Engelsk</string>
+    <string name="hyg_sub_lang_hi">Hindi</string>
+    <string name="hyg_sub_lang_off">Fra</string>
+    <string name="hyg_sub_rewind">Undertekster ved spol tilbage</string>
+    <string name="hyg_sub_rewind_hint">Viser kortvarigt undertekster, når du spoler lidt tilbage</string>
+</resources>

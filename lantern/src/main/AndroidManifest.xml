@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- The in-app updater: Android's installer reports a session's outcome here. -->
+        <receiver
+            android:name="io.github.steffenbb.lanterntv.core.update.UpdateInstallReceiver"
+            android:exported="false" />
+    </application>
+</manifest>

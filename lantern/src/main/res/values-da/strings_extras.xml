@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bølge 4: Sæsonpynt, pauseskærmen, "Hvad skete der sidst?", "Hvor kender jeg hende fra?", Dit år og Din måned. -->
+<resources>
+    <string name="hyg_x_seasonal">Sæsonpynt</string>
+    <string name="hyg_x_seasonal_hint">Lidt sne til jul, gnister til nytår. Aldrig i rolig tilstand.</string>
+
+    <string name="hyg_x_screensaver">Lantern</string>
+    <string name="hyg_x_screensaver_unseen">Ikke set endnu</string>
+    <string name="hyg_x_match">%1$d %% match</string>
+    <string name="hyg_x_screensaver_open">OK åbner titlen</string>
+    <string name="hyg_x_screensaver_family">Familievenlig pauseskærm</string>
+    <string name="hyg_x_idle">Pauseskærm i appen</string>
+    <string name="hyg_x_idle_off">Fra</string>
+    <string name="hyg_x_idle_minutes">Efter %1$d min</string>
+    <string name="hyg_x_screensaver_empty">Ingen titler at vise lige nu.</string>
+
+    <string name="hyg_x_recap_title">Hvad skete der sidst?</string>
+    <string name="hyg_x_recap_upto">Sæson %1$d til og med afsnit %2$d · uden spoilere</string>
+    <string name="hyg_x_recap_away">Det er %1$d dage siden, du sidst så med.</string>
+    <string name="hyg_x_recap_loading">Skriver et resumé uden spoilere …</string>
+    <string name="hyg_x_recap_none">Der er ikke noget resumé af det her endnu.</string>
+    <string name="hyg_x_recap_failed">Resuméet kunne ikke hentes.</string>
+    <string name="hyg_x_recap_play">Afspil</string>
+    <string name="hyg_x_recap_skip">Spring over</string>
+    <string name="hyg_x_retry">Prøv igen</string>
+    <string name="hyg_x_close">Luk</string>
+
+    <string name="hyg_x_cast_title">Medvirkende</string>
+    <string name="hyg_x_cast_where">Hvor kender jeg dem fra?</string>
+    <string name="hyg_x_cast_seen_in">Set i %1$s</string>
+    <string name="hyg_x_cast_and">og</string>
+    <string name="hyg_x_cast_guest">Gæstestjerne</string>
+    <string name="hyg_x_cast_empty">Ingen medvirkende kendt.</string>
+    <string name="hyg_x_cast_failed">Medvirkende kunne ikke hentes.</string>
+    <string name="hyg_x_cast_after_playback">Personens side åbner, når du stopper afspilningen.</string>
+
+    <string name="hyg_x_wrapped">Dit %1$d</string>
+    <string name="hyg_x_month">Din %1$s</string>
+    <string name="hyg_x_wrapped_card_title">Dit %1$d på Lantern er klar</string>
+    <string name="hyg_x_month_card_title">Din %1$s på Lantern</string>
+    <string name="hyg_x_wrapped_card_text">Timer, favoritter og hvem du så mest til.</string>
+    <string name="hyg_x_open_recap">Se det</string>
+    <string name="hyg_x_later">Senere</string>
+    <string name="hyg_x_wrapped_empty">Der er ikke set nok endnu til et tilbageblik.</string>
+    <string name="hyg_x_wrapped_failed">Tilbageblikket kunne ikke hentes.</string>
+    <string name="hyg_x_slide_of">%1$d af %2$d</string>
+    <string name="hyg_x_next">Næste</string>
+    <string name="hyg_x_previous">Forrige</string>
+    <string name="hyg_x_unit_hours">timer</string>
+    <string name="hyg_x_unit_days">dage i træk</string>
+    <string name="hyg_x_unit_episodes">afsnit på én dag</string>
+    <string name="hyg_x_unit_percent">enige</string>
+    <string name="hyg_x_unit_viewings">gange</string>
+    <string name="hyg_x_unit_titles">titler</string>
+    <string name="hyg_x_unit_milestone">i alt</string>
+    <string name="hyg_x_wrapped_hint">◀ ▶ bladrer · OK åbner</string>
+    <string name="hyg_x_skip_preview">Spring forsmag over</string>
+</resources>

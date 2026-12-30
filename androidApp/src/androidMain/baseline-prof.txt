@@ -1,0 +1,16 @@
+Lio/github/steffenbb/lanterntv/api/model/**;
+HSPLio/github/steffenbb/lanterntv/core/data/**;->**(**)**
+HSPLio/github/steffenbb/lanterntv/core/net/**;->**(**)**
+HSPLio/github/steffenbb/lanterntv/core/ui/**;->**(**)**
+HSPLio/github/steffenbb/lanterntv/core/design/**;->**(**)**
+HSPLio/github/steffenbb/lanterntv/core/format/**;->**(**)**
+HSPLio/github/steffenbb/lanterntv/core/nav/**;->**(**)**
+HSPLio/github/steffenbb/lanterntv/phone/home/**;->**(**)**
+HSPLio/github/steffenbb/lanterntv/phone/rows/**;->**(**)**
+HSPLio/github/steffenbb/lanterntv/phone/title/**;->**(**)**
+HSPLio/github/steffenbb/lanterntv/phone/search/**;->**(**)**
+HSPLio/github/steffenbb/lanterntv/phone/browse/**;->**(**)**
+HSPLio/github/steffenbb/lanterntv/phone/ui/**;->**(**)**
+HSPLio/github/steffenbb/lanterntv/phone/tabs/**;->**(**)**
+HSPLio/github/steffenbb/lanterntv/phone/logic/**;->**(**)**
+HSPLio/github/steffenbb/lanterntv/phone/feedback/**;->**(**)**

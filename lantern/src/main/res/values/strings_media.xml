@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme songs on title pages and trailer previews (docs/lantern/trailers-and-themes.md). -->
+    <string name="hyg_media_theme_songs">Theme songs</string>
+    <string name="hyg_media_theme_songs_hint">A series\' theme plays quietly on its page</string>
+    <string name="hyg_media_youtube_trailers">Trailers from YouTube</string>
+    <string name="hyg_media_youtube_trailers_hint">Previews in YouTube\'s player, never on mobile data</string>
+    <string name="hyg_media_trailer_sound">Trailer sound</string>
+    <string name="hyg_media_trailer_sound_hint">The sound fades in slowly once the trailer plays</string>
+    <string name="hyg_sub_primary">Primary subtitles</string>
+    <string name="hyg_sub_primary_hint">Used on new plays (overrides Settings)</string>
+    <string name="hyg_sub_secondary">Secondary subtitles</string>
+    <string name="hyg_sub_secondary_hint">Shown above primary when the track exists</string>
+    <string name="hyg_sub_standard">Default</string>
+    <string name="hyg_sub_standard_primary_da">Default (Danish)</string>
+    <string name="hyg_sub_standard_primary_hi">Default (Hindi)</string>
+    <string name="hyg_sub_standard_secondary_en">Default (English)</string>
+    <string name="hyg_sub_lang_da">Danish</string>
+    <string name="hyg_sub_lang_en">English</string>
+    <string name="hyg_sub_lang_hi">Hindi</string>
+    <string name="hyg_sub_lang_off">Off</string>
+    <string name="hyg_sub_rewind">Subtitles on skip back</string>
+    <string name="hyg_sub_rewind_hint">Briefly shows subtitles when you rewind a few seconds</string>
+</resources>

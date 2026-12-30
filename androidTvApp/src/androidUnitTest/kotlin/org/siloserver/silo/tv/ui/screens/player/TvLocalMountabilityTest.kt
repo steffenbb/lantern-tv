@@ -1,0 +1,34 @@
+package org.siloserver.silo.tv.ui.screens.player
+
+import org.siloserver.silo.common.player.MountedSubtitleTrack
+import org.siloserver.silo.common.player.subtitleArtifactTrackId
+import org.siloserver.silo.model.playback.PlaybackDelivery
+import org.siloserver.silo.model.playback.PlaybackExecutionPlan
+import org.siloserver.silo.model.playback.PlaybackRouteFamily
+import org.siloserver.silo.model.playback.SelectedPlaybackTracks
+import org.siloserver.silo.model.playback.SubtitleIdentity
+import kotlin.test.Test
+import kotlin.test.assertFalse
+import kotlin.test.assertTrue
+
+class TvLocalMountabilityTest {
+    private fun plan(subtitleIndex: Int?) = PlaybackExecutionPlan(
+        planId = "plan",
+        delivery = PlaybackDelivery.ORIGINAL_HTTP,
+        routeFamily = PlaybackRouteFamily.PLATFORM_NATIVE,
+        selectedTracks = SelectedPlaybackTracks(subtitleIndex = subtitleIndex),
+    )
+
+    private fun track(index: Int, id: String) =
+        MountedSubtitleTrack(index, id, "English", "en", "text/vtt", false, false)
+
+    // An in-place switch to a native track left sidecar 3 in the MediaItem.
+    private val mounted = listOf(track(0, subtitleArtifactTrackId(3)), track(1, "5"))
+
+    @Test fun aSidecarCountsOnlyWhileThePlanSelectsIt() {
+        val sidecar = SubtitleIdentity.ServerSidecar(3)
+        assertTrue(isTvLocallyMountable(sidecar, plan(subtitleIndex = 3), emptyList(), mounted))
+        assertFalse(isTvLocallyMountable(sidecar, plan(subtitleIndex = 4), emptyList(), mounted))
+        assertFalse(isTvLocallyMountable(sidecar, plan(subtitleIndex = null), emptyList(), mounted))
+    }
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Title ratings: Rotten Tomatoes, IMDb, TMDB, Trakt (docs/lantern/ratings.md). -->
+<resources>
+    <string name="hyg_sort_rt">Rotten Tomatoes</string>
+    <string name="hyg_sort_imdb">IMDb</string>
+    <string name="hyg_rating_rt_fresh">Rotten Tomatoes critics: %1$s, fresh</string>
+    <string name="hyg_rating_rt_rotten">Rotten Tomatoes critics: %1$s, rotten</string>
+    <string name="hyg_rating_audience">Rotten Tomatoes audience: %1$s</string>
+    <string name="hyg_rating_imdb">IMDb: %1$s</string>
+    <string name="hyg_rating_tmdb">TMDB: %1$s</string>
+    <string name="hyg_rating_trakt">Trakt: %1$s</string>
+    <string name="hyg_sort_list_added">Newest on the list</string>
+</resources>

@@ -1,0 +1,28 @@
+Lantern TV
+Copyright (C) 2026 Lantern TV contributors
+
+This project is part of the open-source Lantern suite for Silo Media Server:
+  - Lantern TV:     https://github.com/steffenbb/lantern-tv
+  - Lantern Track:  https://github.com/steffenbb/lantern-track
+  - Lantern Books:  https://github.com/steffenbb/lantern-books
+  - Lantern Bridge: https://github.com/steffenbb/lantern-bridge
+
+License
+-------
+Lantern TV is distributed under the GNU Affero General Public License v3.0
+(AGPL-3.0) with the Platform Distribution Exception described in
+PLATFORM-EXCEPTION.md. See LICENSE for the full text.
+
+Upstream & Third-Party Attribution
+----------------------------------
+Lantern TV builds upon the Silo Android client:
+  Silo Media Player / silo-android
+  https://github.com/Silo-Server/silo-android
+  Licensed under AGPL-3.0 (with PLATFORM-EXCEPTION.md).
+
+"Silo" and "Silo Media Player" are trademarks of their respective owners.
+Lantern TV is an independent, unofficial client and companion recommendation
+API; it is not endorsed by or affiliated with Silo Media Server.
+
+See THIRD_PARTY_NOTICES.md and TRADEMARK.md for complete dependency and
+trademark notices.

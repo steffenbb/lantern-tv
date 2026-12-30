@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lantern's phone remote for the TV app. Keys start with hyg_rm_. -->
+<resources>
+    <string name="hyg_rm_on_tv">On %1$s</string>
+    <string name="hyg_rm_tv_ready">Lantern is ready</string>
+    <string name="hyg_rm_tv_ready_hint">Move around the TV from here</string>
+    <string name="hyg_rm_pad_hint">Tap or swipe to move · hold OK for more</string>
+    <string name="hyg_rm_type_hint">Search on the TV…</string>
+    <string name="hyg_rm_close_keyboard">Close search</string>
+    <string name="hyg_rm_up">Up</string>
+    <string name="hyg_rm_down">Down</string>
+    <string name="hyg_rm_left">Left</string>
+    <string name="hyg_rm_right">Right</string>
+    <string name="hyg_rm_ok">OK</string>
+    <string name="hyg_rm_more">More options</string>
+    <string name="hyg_rm_back">Back</string>
+    <string name="hyg_rm_home">Home</string>
+    <string name="hyg_rm_search">Search</string>
+    <string name="hyg_rm_play">Play</string>
+    <string name="hyg_rm_pause">Pause</string>
+    <string name="hyg_rm_mode_playing">Now playing</string>
+    <string name="hyg_rm_mode_remote">Remote</string>
+    <string name="hyg_rm_show_on_tv">Show on TV</string>
+    <string name="hyg_rm_shown_on_tv">Opened on %1$s</string>
+</resources>

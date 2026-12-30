@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Opdateringer i appen (docs/lantern/releases.md). -->
+<resources>
+    <string name="hyg_up_available_title">Ny version (%1$s) klar</string>
+    <string name="hyg_up_installed">Du har version %1$s</string>
+    <string name="hyg_up_whats_new">Nyt i denne version</string>
+    <string name="hyg_up_size">%1$s MB</string>
+    <string name="hyg_up_update">Opdater</string>
+    <string name="hyg_up_later">Senere</string>
+    <string name="hyg_up_close">Luk</string>
+    <string name="hyg_up_retry">Prøv igen</string>
+    <string name="hyg_up_downloading">Henter … %1$d %%</string>
+    <string name="hyg_up_downloading_unknown">Henter …</string>
+    <string name="hyg_up_installing">Android beder dig bekræfte opdateringen.</string>
+    <string name="hyg_up_permission_title">Lad Lantern installere opdateringer</string>
+    <string name="hyg_up_permission_body">Android skal tillade, at Lantern installerer apps. Slå \"Tillad fra denne kilde\" til for Lantern i Indstillinger, og kom så tilbage hertil – så fortsætter opdateringen.</string>
+    <string name="hyg_up_open_settings">Åbn Indstillinger</string>
+    <string name="hyg_up_check">Søg efter opdatering</string>
+    <string name="hyg_up_checking">Søger efter opdatering …</string>
+    <string name="hyg_up_up_to_date">Du har den nyeste version</string>
+    <string name="hyg_up_failed_title">Opdateringen lykkedes ikke</string>
+    <string name="hyg_up_failed_network">Opdateringen kunne ikke hentes. Tjek forbindelsen, og prøv igen.</string>
+    <string name="hyg_up_failed_checksum">Den hentede fil var ikke hel. Prøv igen.</string>
+    <string name="hyg_up_failed_install">Android installerede ikke opdateringen.</string>
+</resources>

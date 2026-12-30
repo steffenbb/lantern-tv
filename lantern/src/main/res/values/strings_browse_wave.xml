@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Browsing and discovery (wave contract): search, brands, lists, calendar, surprise, badges. -->
+<resources>
+    <string name="hyg_w_top_result">Top result</string>
+    <string name="hyg_w_recent">Recent searches</string>
+    <string name="hyg_w_clear_recent">Clear</string>
+    <string name="hyg_w_remove_recent">Remove %1$s</string>
+    <string name="hyg_w_voice">Search by voice</string>
+    <string name="hyg_w_brands">Networks and studios</string>
+    <plurals name="hyg_w_titles_count">
+        <item quantity="one">%d title</item>
+        <item quantity="other">%d titles</item>
+    </plurals>
+    <string name="hyg_w_network">TV network</string>
+    <string name="hyg_w_studio">Studio</string>
+    <string name="hyg_w_my_lists">My lists</string>
+    <string name="hyg_w_smart_lists">Smart lists</string>
+    <string name="hyg_w_smart">Smart</string>
+    <string name="hyg_w_lists_empty">No lists yet. Lists you make on Lantern\'s website show up here.</string>
+    <string name="hyg_w_list_empty">This list is empty.</string>
+    <string name="hyg_w_calendar">Calendar</string>
+    <string name="hyg_w_calendar_empty">Nothing on its way in the next 30 days.</string>
+    <string name="hyg_w_surprise">Surprise me</string>
+    <string name="hyg_w_surprise_another">Another one</string>
+    <string name="hyg_w_surprise_title">Tonight\'s pick</string>
+    <string name="hyg_w_finish_yes">Yes</string>
+    <string name="hyg_w_finish_pause">Pause</string>
+    <string name="hyg_w_finish_stop">Stop</string>
+    <string name="hyg_w_finish_not_now">Not now</string>
+    <string name="hyg_w_finish_question">Did you finish %1$s?</string>
+    <string name="hyg_taste_question">What did you think of %1$s?</string>
+    <string name="hyg_taste_love">Loved it</string>
+    <string name="hyg_taste_like">Liked it</string>
+    <string name="hyg_taste_meh">It was okay</string>
+    <string name="hyg_taste_dislike">Not for me</string>
+    <string name="hyg_taste_unseen">Haven\'t seen it</string>
+    <string name="hyg_taste_banner_title">Personalize your taste</string>
+    <string name="hyg_taste_banner_sub">Rate a few titles in 20 seconds for sharper picks.</string>
+    <string name="hyg_taste_start">Start taste test</string>
+    <string name="hyg_pick3">Pick from 3</string>
+    <string name="hyg_pick3_title">Which one sounds best?</string>
+    <string name="hyg_pick3_safe">Safe pick</string>
+    <string name="hyg_pick3_fresh">Fresh match</string>
+    <string name="hyg_pick3_wild">Wildcard</string>
+    <string name="hyg_pick3_again">3 new picks</string>
+    <string name="hyg_pivot_row">Similar to what you just viewed</string>
+    <string name="hyg_pivot_seed">Because you looked at %1$s</string>
+    <string name="hyg_trailers_feed">Trailer feed</string>
+    <string name="hyg_trailers_watch">Watch now</string>
+    <string name="hyg_trailers_add_list">Add to list</string>
+    <string name="hyg_trailers_not_for_me">Not for me</string>
+    <string name="hyg_w_answer_failed">That didn\'t save. Try again.</string>
+    <string name="hyg_w_nothing_here">Nothing here yet</string>
+    <string name="hyg_w_badge_watched">Seen</string>
+    <string name="hyg_w_badge_new_episode">New episode</string>
+    <string name="hyg_w_badge_new_season">New season</string>
+    <string name="hyg_w_badge_danish_audio">Danish audio</string>
+    <string name="hyg_w_badge_last_chance">Last chance</string>
+    <string name="hyg_w_badge_next">Next</string>
+    <string name="hyg_w_badge_current">Now</string>
+    <string name="hyg_w_badge_request">Request</string>
+    <string name="hyg_person_awards">Awards &amp; recognition</string>
+    <string name="hyg_person_award_for">for %1$s</string>
+    <string name="hyg_person_franchises">Movie franchises</string>
+    <plurals name="hyg_person_franchise_count">
+        <item quantity="one">%d movie in franchise</item>
+        <item quantity="other">%d movies in franchise</item>
+    </plurals>
+</resources>

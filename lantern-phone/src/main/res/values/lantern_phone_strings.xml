@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lantern phone screens only. Shared strings are hyg_* in :lantern. Keys start with hyg_ph_. -->
+<resources>
+    <string name="hyg_ph_app_name">Lantern</string>
+    <string name="hyg_ph_cast">Cast</string>
+    <string name="hyg_ph_profile">Profile</string>
+    <string name="hyg_ph_back">Back</string>
+    <string name="hyg_ph_more_options">More options</string>
+    <string name="hyg_ph_see_all_row">See all: %1$s</string>
+    <string name="hyg_ph_hero_page">Highlight %1$d of %2$d</string>
+    <string name="hyg_ph_top10_rank">Number %1$d</string>
+    <string name="hyg_ph_left">%1$s left</string>
+    <string name="hyg_ph_in_days">in %1$d days</string>
+    <string name="hyg_ph_tomorrow">tomorrow</string>
+    <string name="hyg_ph_today">today</string>
+    <string name="hyg_ph_out_now">Out now</string>
+    <string name="hyg_ph_watch_trailer">Watch trailer: %1$s</string>
+    <string name="hyg_ph_friend_rating">%1$s gave it %2$d</string>
+    <string name="hyg_ph_friends_line_one">%1$s rated it %2$s</string>
+    <string name="hyg_ph_friends_status">%1$s · %2$s</string>
+    <string name="hyg_ph_calm_mode">Calm mode</string>
+    <string name="hyg_ph_calm_mode_hint">No sliding highlights, no fades</string>
+    <string name="hyg_ph_sort_by">Sort by</string>
+    <string name="hyg_ph_filters">Filters</string>
+    <string name="hyg_ph_filters_count">Filters · %1$d</string>
+    <string name="hyg_ph_any">Any</string>
+    <string name="hyg_ph_yes">Yes</string>
+    <string name="hyg_ph_no">No</string>
+    <string name="hyg_ph_rating_at_least">%1$s+</string>
+    <string name="hyg_ph_age_up_to">Up to %1$s+</string>
+    <string name="hyg_ph_remove_filter">Remove filter %1$s</string>
+    <string name="hyg_ph_show_count">Show results</string>
+    <string name="hyg_ph_rate_title">Rate %1$s</string>
+    <string name="hyg_ph_thumbs_up">I liked it</string>
+    <string name="hyg_ph_thumbs_down">Not for me</string>
+    <string name="hyg_ph_clear_rating">Clear rating</string>
+    <string name="hyg_ph_your_rating">Your rating: %1$s</string>
+    <string name="hyg_ph_fewer_from_row">You will see fewer like this</string>
+    <string name="hyg_ph_marked_seen">Marked as seen</string>
+    <string name="hyg_ph_not_now_done">Hidden for 30 days</string>
+    <string name="hyg_ph_added_to_list">Added to My list</string>
+    <string name="hyg_ph_removed_from_list">Removed from My list</string>
+    <string name="hyg_ph_rated">Rated %1$s</string>
+    <string name="hyg_ph_more_choices">More choices</string>
+    <string name="hyg_ph_more_choices_hint">Versions, audio, subtitles, download, Watch Party</string>
+    <string name="hyg_ph_not_on_server">Not on your server yet</string>
+    <string name="hyg_ph_hidden_title">You said this is not for you</string>
+    <string name="hyg_ph_episode_number">%1$d. %2$s</string>
+    <string name="hyg_ph_episode_fallback">Episode %1$d</string>
+    <string name="hyg_ph_episodes_count">%1$d episodes</string>
+    <string name="hyg_ph_directed_by">Directed by %1$s</string>
+    <string name="hyg_ph_less">Less</string>
+    <string name="hyg_ph_clear_search">Clear search</string>
+    <string name="hyg_ph_mood_suggestions">Try a mood</string>
+    <string name="hyg_ph_titles_mode">Titles</string>
+    <string name="hyg_ph_mood_working">Finding something that fits…</string>
+    <string name="hyg_ph_type_all">Everything</string>
+    <string name="hyg_ph_watched_badge">Watched</string>
+    <string name="hyg_ph_why_match">%1$d %% match for you</string>
+    <string name="hyg_ph_why_rating">Rated %1$s by %2$d people</string>
+    <string name="hyg_ph_why_rating_short">Rated %1$s</string>
+    <string name="hyg_ph_offline_home">Showing your Silo home</string>
+    <string-array name="hyg_ph_mood_presets">
+        <item>Something warm and funny</item>
+        <item>Nordic crime tonight</item>
+        <item>Short and sweet</item>
+        <item>For the whole family</item>
+        <item>Edge of my seat</item>
+        <item>A good cry</item>
+        <item>Under 30 min</item>
+        <item>Binge-worthy</item>
+        <item>Thought-provoking</item>
+        <item>Easy background watch</item>
+    </string-array>
+</resources>
